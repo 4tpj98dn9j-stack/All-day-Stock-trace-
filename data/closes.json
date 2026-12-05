@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05T02:53:53Z",
+  "updated_at": "2026-12-05T04:40:00Z",
   "reference_symbol": "^GSPC",
   "reference_date": "2026-12-04",
   "indices": {
@@ -13,7 +13,7 @@
     "^DJI": {
       "name": "다우지수",
       "date": "2026-12-04",
-      "close": 50760.7891,
+      "close": 50760.8008,
       "prev_close": 51156.8711,
       "pct_change": -0.7742
     },
