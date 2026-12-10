@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10T09:33:31Z",
+  "updated_at": "2026-12-10T11:30:23Z",
   "reference_symbol": "^GSPC",
   "reference_date": "2026-12-09",
   "indices": {
@@ -34,9 +34,9 @@
     "NQ=F": {
       "name": "나스닥100 선물",
       "date": "2026-12-10",
-      "close": 26572.5,
+      "close": 26741.25,
       "prev_close": 26884.25,
-      "pct_change": -1.1596
+      "pct_change": -0.5319
     },
     "^RUT": {
       "name": "러셀2000",
@@ -48,9 +48,9 @@
     "^VIX": {
       "name": "VIX",
       "date": "2026-12-10",
-      "close": 21.56,
+      "close": 21.19,
       "prev_close": 20.73,
-      "pct_change": 4.0039
+      "pct_change": 2.219
     }
   },
   "holdings": {
