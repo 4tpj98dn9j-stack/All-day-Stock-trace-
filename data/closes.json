@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15T16:57:57Z",
+  "updated_at": "2026-12-16T09:30:12Z",
   "reference_symbol": "^GSPC",
   "reference_date": "2026-12-15",
   "indices": {
@@ -33,10 +33,10 @@
     },
     "NQ=F": {
       "name": "나스닥100 선물",
-      "date": "2026-12-15",
-      "close": 26307.75,
-      "prev_close": 25987.25,
-      "pct_change": 1.2333
+      "date": "2026-12-16",
+      "close": 26315.5,
+      "prev_close": 25748.5,
+      "pct_change": 2.2021
     },
     "^RUT": {
       "name": "러셀2000",
@@ -47,59 +47,59 @@
     },
     "^VIX": {
       "name": "VIX",
-      "date": "2026-12-15",
-      "close": 25.04,
+      "date": "2026-12-16",
+      "close": 24.23,
       "prev_close": 24.61,
-      "pct_change": 1.7473
+      "pct_change": -1.5441
     }
   },
   "holdings": {
     "NOW": {
       "date": "2026-12-15",
-      "close": 77.71,
-      "prev_close": 77.99,
-      "pct_change": -0.359,
-      "source": "history",
+      "close": 77.27,
+      "prev_close": 76.52,
+      "pct_change": 0.9801,
+      "source": "fast_info",
       "stale": false
     },
     "TSLA": {
       "date": "2026-12-15",
-      "close": 369.1575,
-      "prev_close": 362.57,
-      "pct_change": 1.8169,
-      "source": "history",
+      "close": 366.18,
+      "prev_close": 364.8,
+      "pct_change": 0.3783,
+      "source": "fast_info",
       "stale": false
     },
     "SPCX": {
       "date": "2026-12-15",
-      "close": 148.19,
-      "prev_close": 146.95,
-      "pct_change": 0.8438,
-      "source": "history",
+      "close": 149.25,
+      "prev_close": 148.4,
+      "pct_change": 0.5728,
+      "source": "fast_info",
       "stale": false
     },
     "INFQ": {
       "date": "2026-12-15",
-      "close": 9.0,
-      "prev_close": 8.48,
-      "pct_change": 6.1321,
-      "source": "history",
+      "close": 9.1,
+      "prev_close": 8.96,
+      "pct_change": 1.5625,
+      "source": "fast_info",
       "stale": false
     },
     "PL": {
       "date": "2026-12-15",
-      "close": 12.04,
-      "prev_close": 11.78,
-      "pct_change": 2.2071,
-      "source": "history",
+      "close": 11.83,
+      "prev_close": 11.6,
+      "pct_change": 1.9828,
+      "source": "fast_info",
       "stale": false
     },
     "QCOM": {
       "date": "2026-12-15",
-      "close": 148.19,
-      "prev_close": 148.35,
-      "pct_change": -0.1079,
-      "source": "history",
+      "close": 145.98,
+      "prev_close": 145.5712,
+      "pct_change": 0.2808,
+      "source": "fast_info",
       "stale": false
     }
   }
