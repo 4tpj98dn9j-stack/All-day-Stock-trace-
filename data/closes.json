@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T01:47:13Z",
+  "updated_at": "2026-12-17T03:27:43Z",
   "reference_symbol": "^GSPC",
   "reference_date": "2026-12-16",
   "indices": {
@@ -34,9 +34,9 @@
     "NQ=F": {
       "name": "나스닥100 선물",
       "date": "2026-12-16",
-      "close": 26613.25,
+      "close": 26778.5,
       "prev_close": 25748.5,
-      "pct_change": 3.3584
+      "pct_change": 4.0002
     },
     "^RUT": {
       "name": "러셀2000",
@@ -57,49 +57,49 @@
     "NOW": {
       "date": "2026-12-16",
       "close": 75.91,
-      "prev_close": 76.2627,
-      "pct_change": -0.4625,
-      "source": "fast_info",
+      "prev_close": 77.27,
+      "pct_change": -1.7601,
+      "source": "history",
       "stale": false
     },
     "TSLA": {
       "date": "2026-12-16",
       "close": 363.56,
-      "prev_close": 364.9,
-      "pct_change": -0.3672,
-      "source": "fast_info",
+      "prev_close": 366.18,
+      "pct_change": -0.7155,
+      "source": "history",
       "stale": false
     },
     "SPCX": {
       "date": "2026-12-16",
       "close": 147.21,
-      "prev_close": 148.4,
-      "pct_change": -0.8019,
-      "source": "fast_info",
+      "prev_close": 149.25,
+      "pct_change": -1.3668,
+      "source": "history",
       "stale": false
     },
     "INFQ": {
       "date": "2026-12-16",
       "close": 8.74,
-      "prev_close": 9.01,
-      "pct_change": -2.9967,
-      "source": "fast_info",
+      "prev_close": 9.1,
+      "pct_change": -3.9561,
+      "source": "history",
       "stale": false
     },
     "PL": {
       "date": "2026-12-16",
       "close": 11.8,
-      "prev_close": 11.76,
-      "pct_change": 0.3401,
-      "source": "fast_info",
+      "prev_close": 11.83,
+      "pct_change": -0.2536,
+      "source": "history",
       "stale": false
     },
     "QCOM": {
       "date": "2026-12-16",
       "close": 157.21,
-      "prev_close": 145.45,
-      "pct_change": 8.0853,
-      "source": "fast_info",
+      "prev_close": 145.98,
+      "pct_change": 7.6928,
+      "source": "history",
       "stale": false
     }
   }
