@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T00:32:02Z",
+  "updated_at": "2026-12-18T02:38:42Z",
   "reference_symbol": "^GSPC",
   "reference_date": "2026-12-17",
   "indices": {
@@ -34,9 +34,9 @@
     "NQ=F": {
       "name": "나스닥100 선물",
       "date": "2026-12-17",
-      "close": 27462.0,
+      "close": 27407.5,
       "prev_close": 26249.0,
-      "pct_change": 4.6211
+      "pct_change": 4.4135
     },
     "^RUT": {
       "name": "러셀2000",
@@ -59,7 +59,7 @@
       "close": 79.14,
       "prev_close": 75.91,
       "pct_change": 4.255,
-      "source": "history",
+      "source": "fast_info",
       "stale": false
     },
     "TSLA": {
@@ -73,25 +73,25 @@
     "SPCX": {
       "date": "2026-12-17",
       "close": 152.41,
-      "prev_close": 147.21,
-      "pct_change": 3.5324,
-      "source": "history",
+      "prev_close": 147.3998,
+      "pct_change": 3.3991,
+      "source": "fast_info",
       "stale": false
     },
     "INFQ": {
       "date": "2026-12-17",
       "close": 9.95,
-      "prev_close": 8.74,
-      "pct_change": 13.8444,
-      "source": "history",
+      "prev_close": 8.84,
+      "pct_change": 12.5566,
+      "source": "fast_info",
       "stale": false
     },
     "PL": {
       "date": "2026-12-17",
       "close": 12.29,
-      "prev_close": 11.8,
-      "pct_change": 4.1525,
-      "source": "history",
+      "prev_close": 11.76,
+      "pct_change": 4.5068,
+      "source": "fast_info",
       "stale": false
     },
     "QCOM": {
