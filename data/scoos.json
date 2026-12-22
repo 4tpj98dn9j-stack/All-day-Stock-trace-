@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-15T16:09:55Z",
+  "updated_at": "2026-12-22T03:27:51Z",
   "source": "Federal Reserve Board, SCOOS (FRED release 571)",
   "unit": "순비율(%)",
-  "latest_date": "2026-07-01",
-  "latest_quarter": "2026 Q3",
+  "latest_date": "2026-10-01",
+  "latest_quarter": "2026 Q4",
   "groups": [
     {
       "title": "기초시장 유동성·기능 개선 응답",
@@ -15,15 +15,11 @@
             {
               "id": "EXHE3C5Q55NP",
               "name": "투자등급 회사채",
-              "date": "2026-07-01",
-              "value": -11.76,
-              "prev_value": 10.0,
-              "change": -21.76,
+              "date": "2026-10-01",
+              "value": -5.0,
+              "prev_value": -11.76,
+              "change": 6.76,
               "history": [
-                {
-                  "date": "2011-10-01",
-                  "value": -33.33
-                },
                 {
                   "date": "2012-01-01",
                   "value": 25.0
@@ -259,21 +255,21 @@
                 {
                   "date": "2026-07-01",
                   "value": -11.76
+                },
+                {
+                  "date": "2026-10-01",
+                  "value": -5.0
                 }
               ]
             },
             {
               "id": "EXHE3C5Q59NP",
               "name": "하이일드 회사채",
-              "date": "2026-07-01",
-              "value": -12.5,
-              "prev_value": 5.26,
-              "change": -17.76,
+              "date": "2026-10-01",
+              "value": -10.53,
+              "prev_value": -12.5,
+              "change": 1.97,
               "history": [
-                {
-                  "date": "2011-10-01",
-                  "value": -50.0
-                },
                 {
                   "date": "2012-01-01",
                   "value": 18.75
@@ -509,21 +505,21 @@
                 {
                   "date": "2026-07-01",
                   "value": -12.5
+                },
+                {
+                  "date": "2026-10-01",
+                  "value": -10.53
                 }
               ]
             },
             {
               "id": "EXHE3C5Q73NP",
               "name": "CMBS",
-              "date": "2026-07-01",
-              "value": 10.0,
-              "prev_value": 28.57,
-              "change": -18.57,
+              "date": "2026-10-01",
+              "value": 0.0,
+              "prev_value": 10.0,
+              "change": -10.0,
               "history": [
-                {
-                  "date": "2011-10-01",
-                  "value": -45.45
-                },
                 {
                   "date": "2012-01-01",
                   "value": 30.77
@@ -759,6 +755,10 @@
                 {
                   "date": "2026-07-01",
                   "value": 10.0
+                },
+                {
+                  "date": "2026-10-01",
+                  "value": 0.0
                 }
               ]
             }
@@ -770,15 +770,11 @@
             {
               "id": "EXHE3C6Q65NP",
               "name": "Agency RMBS",
-              "date": "2026-07-01",
-              "value": 6.67,
-              "prev_value": 16.67,
-              "change": -10.0,
+              "date": "2026-10-01",
+              "value": -5.56,
+              "prev_value": 6.67,
+              "change": -12.23,
               "history": [
-                {
-                  "date": "2011-10-01",
-                  "value": -38.89
-                },
                 {
                   "date": "2012-01-01",
                   "value": 17.65
@@ -1014,21 +1010,21 @@
                 {
                   "date": "2026-07-01",
                   "value": 6.67
+                },
+                {
+                  "date": "2026-10-01",
+                  "value": -5.56
                 }
               ]
             },
             {
               "id": "EXHE3C6Q69NP",
               "name": "Non-agency RMBS",
-              "date": "2026-07-01",
-              "value": 8.33,
-              "prev_value": 20.0,
-              "change": -11.67,
+              "date": "2026-10-01",
+              "value": 0.0,
+              "prev_value": 8.33,
+              "change": -8.33,
               "history": [
-                {
-                  "date": "2011-10-01",
-                  "value": -50.0
-                },
                 {
                   "date": "2012-01-01",
                   "value": 21.43
@@ -1264,21 +1260,21 @@
                 {
                   "date": "2026-07-01",
                   "value": 8.33
+                },
+                {
+                  "date": "2026-10-01",
+                  "value": 0.0
                 }
               ]
             },
             {
               "id": "EXHE3C6Q77NP",
               "name": "소비자 ABS",
-              "date": "2026-07-01",
-              "value": 8.33,
-              "prev_value": 23.08,
-              "change": -14.75,
+              "date": "2026-10-01",
+              "value": -20.0,
+              "prev_value": 8.33,
+              "change": -28.33,
               "history": [
-                {
-                  "date": "2011-10-01",
-                  "value": -50.0
-                },
                 {
                   "date": "2012-01-01",
                   "value": 27.27
@@ -1514,6 +1510,10 @@
                 {
                   "date": "2026-07-01",
                   "value": 8.33
+                },
+                {
+                  "date": "2026-10-01",
+                  "value": -20.0
                 }
               ]
             }
@@ -1531,15 +1531,11 @@
             {
               "id": "EXHE3C1Q53NP",
               "name": "투자등급 회사채",
-              "date": "2026-07-01",
-              "value": 11.76,
-              "prev_value": 5.0,
-              "change": 6.76,
+              "date": "2026-10-01",
+              "value": 5.0,
+              "prev_value": 11.76,
+              "change": -6.76,
               "history": [
-                {
-                  "date": "2011-10-01",
-                  "value": 0.0
-                },
                 {
                   "date": "2012-01-01",
                   "value": 12.5
@@ -1775,21 +1771,21 @@
                 {
                   "date": "2026-07-01",
                   "value": 11.76
+                },
+                {
+                  "date": "2026-10-01",
+                  "value": 5.0
                 }
               ]
             },
             {
               "id": "EXHE3C1Q57NP",
               "name": "하이일드 회사채",
-              "date": "2026-07-01",
-              "value": 12.5,
-              "prev_value": 10.53,
-              "change": 1.97,
+              "date": "2026-10-01",
+              "value": 10.53,
+              "prev_value": 12.5,
+              "change": -1.97,
               "history": [
-                {
-                  "date": "2011-10-01",
-                  "value": 7.14
-                },
                 {
                   "date": "2012-01-01",
                   "value": 20.0
@@ -2025,6 +2021,10 @@
                 {
                   "date": "2026-07-01",
                   "value": 12.5
+                },
+                {
+                  "date": "2026-10-01",
+                  "value": 10.53
                 }
               ]
             }
@@ -2036,15 +2036,11 @@
             {
               "id": "EXHE3C2Q61NP",
               "name": "주식",
-              "date": "2026-07-01",
-              "value": 35.71,
-              "prev_value": 41.18,
-              "change": -5.47,
+              "date": "2026-10-01",
+              "value": -11.76,
+              "prev_value": 35.71,
+              "change": -47.47,
               "history": [
-                {
-                  "date": "2011-10-01",
-                  "value": 0.0
-                },
                 {
                   "date": "2012-01-01",
                   "value": 15.0
@@ -2280,21 +2276,21 @@
                 {
                   "date": "2026-07-01",
                   "value": 35.71
+                },
+                {
+                  "date": "2026-10-01",
+                  "value": -11.76
                 }
               ]
             },
             {
               "id": "EXHE3C2Q71NP",
               "name": "CMBS",
-              "date": "2026-07-01",
-              "value": 30.0,
-              "prev_value": 28.57,
-              "change": 1.43,
+              "date": "2026-10-01",
+              "value": 13.33,
+              "prev_value": 30.0,
+              "change": -16.67,
               "history": [
-                {
-                  "date": "2011-10-01",
-                  "value": 0.0
-                },
                 {
                   "date": "2012-01-01",
                   "value": 15.38
@@ -2530,6 +2526,10 @@
                 {
                   "date": "2026-07-01",
                   "value": 30.0
+                },
+                {
+                  "date": "2026-10-01",
+                  "value": 13.33
                 }
               ]
             }
@@ -2541,15 +2541,11 @@
             {
               "id": "EXHE3C3Q63NP",
               "name": "Agency RMBS",
-              "date": "2026-07-01",
-              "value": -6.67,
-              "prev_value": -5.56,
-              "change": -1.11,
+              "date": "2026-10-01",
+              "value": -11.11,
+              "prev_value": -6.67,
+              "change": -4.44,
               "history": [
-                {
-                  "date": "2011-10-01",
-                  "value": -5.56
-                },
                 {
                   "date": "2012-01-01",
                   "value": 11.76
@@ -2785,21 +2781,21 @@
                 {
                   "date": "2026-07-01",
                   "value": -6.67
+                },
+                {
+                  "date": "2026-10-01",
+                  "value": -11.11
                 }
               ]
             },
             {
               "id": "EXHE3C3Q67NP",
               "name": "Non-agency RMBS",
-              "date": "2026-07-01",
-              "value": -8.33,
-              "prev_value": 13.33,
-              "change": -21.66,
+              "date": "2026-10-01",
+              "value": 0.0,
+              "prev_value": -8.33,
+              "change": 8.33,
               "history": [
-                {
-                  "date": "2011-10-01",
-                  "value": -13.33
-                },
                 {
                   "date": "2012-01-01",
                   "value": 13.33
@@ -3035,6 +3031,10 @@
                 {
                   "date": "2026-07-01",
                   "value": -8.33
+                },
+                {
+                  "date": "2026-10-01",
+                  "value": 0.0
                 }
               ]
             }
@@ -3046,15 +3046,11 @@
             {
               "id": "EXHE3C4Q75NP",
               "name": "소비자 ABS",
-              "date": "2026-07-01",
-              "value": -8.33,
-              "prev_value": 7.69,
-              "change": -16.02,
+              "date": "2026-10-01",
+              "value": -6.67,
+              "prev_value": -8.33,
+              "change": 1.66,
               "history": [
-                {
-                  "date": "2011-10-01",
-                  "value": 16.67
-                },
                 {
                   "date": "2012-01-01",
                   "value": 18.18
@@ -3290,6 +3286,10 @@
                 {
                   "date": "2026-07-01",
                   "value": -8.33
+                },
+                {
+                  "date": "2026-10-01",
+                  "value": -6.67
                 }
               ]
             }
