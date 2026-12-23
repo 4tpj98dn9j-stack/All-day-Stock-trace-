@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T01:23:14Z",
+  "updated_at": "2026-12-23T03:33:30Z",
   "reference_symbol": "^GSPC",
   "reference_date": "2026-12-22",
   "indices": {
@@ -34,9 +34,9 @@
     "NQ=F": {
       "name": "나스닥100 선물",
       "date": "2026-12-22",
-      "close": 27839.5,
+      "close": 27664.0,
       "prev_close": 28177.5,
-      "pct_change": -1.1995
+      "pct_change": -1.8224
     },
     "^RUT": {
       "name": "러셀2000",
