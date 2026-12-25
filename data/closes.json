@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T01:18:52Z",
+  "updated_at": "2026-12-25T03:19:37Z",
   "reference_symbol": "^GSPC",
   "reference_date": "2026-12-24",
   "indices": {
@@ -57,49 +57,49 @@
     "NOW": {
       "date": "2026-12-24",
       "close": 80.26,
-      "prev_close": 78.31,
-      "pct_change": 2.4901,
-      "source": "fast_info",
+      "prev_close": 78.08,
+      "pct_change": 2.792,
+      "source": "history",
       "stale": false
     },
     "TSLA": {
       "date": "2026-12-24",
       "close": 393.52,
-      "prev_close": 393.92,
-      "pct_change": -0.1015,
-      "source": "fast_info",
+      "prev_close": 394.02,
+      "pct_change": -0.1269,
+      "source": "history",
       "stale": false
     },
     "SPCX": {
       "date": "2026-12-24",
       "close": 155.15,
-      "prev_close": 155.4383,
-      "pct_change": -0.1855,
-      "source": "fast_info",
+      "prev_close": 154.91,
+      "pct_change": 0.1549,
+      "source": "history",
       "stale": false
     },
     "INFQ": {
       "date": "2026-12-24",
       "close": 9.36,
-      "prev_close": 9.14,
-      "pct_change": 2.407,
-      "source": "fast_info",
+      "prev_close": 9.11,
+      "pct_change": 2.7442,
+      "source": "history",
       "stale": false
     },
     "PL": {
       "date": "2026-12-24",
       "close": 12.57,
-      "prev_close": 12.84,
-      "pct_change": -2.1028,
-      "source": "fast_info",
+      "prev_close": 12.82,
+      "pct_change": -1.9501,
+      "source": "history",
       "stale": false
     },
     "QCOM": {
       "date": "2026-12-24",
       "close": 164.86,
-      "prev_close": 164.2,
-      "pct_change": 0.4019,
-      "source": "fast_info",
+      "prev_close": 164.19,
+      "pct_change": 0.4081,
+      "source": "history",
       "stale": false
     }
   }
