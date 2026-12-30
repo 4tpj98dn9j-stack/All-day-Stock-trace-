@@ -1,105 +1,105 @@
 {
-  "updated_at": "2026-12-29T04:50:27Z",
+  "updated_at": "2026-12-30T01:52:19Z",
   "reference_symbol": "^GSPC",
-  "reference_date": "2026-12-28",
+  "reference_date": "2026-12-29",
   "indices": {
     "^GSPC": {
       "name": "S&P500",
-      "date": "2026-12-28",
-      "close": 7418.9702,
-      "prev_close": 7430.9302,
-      "pct_change": -0.1609
+      "date": "2026-12-29",
+      "close": 7393.3999,
+      "prev_close": 7418.9702,
+      "pct_change": -0.3447
     },
     "^DJI": {
       "name": "다우지수",
-      "date": "2026-12-28",
-      "close": 50481.9219,
-      "prev_close": 50539.1484,
-      "pct_change": -0.1132
+      "date": "2026-12-29",
+      "close": 50455.9414,
+      "prev_close": 50481.9219,
+      "pct_change": -0.0515
     },
     "^IXIC": {
       "name": "나스닥종합지수",
-      "date": "2026-12-28",
-      "close": 25090.6309,
-      "prev_close": 25187.1504,
-      "pct_change": -0.3832
+      "date": "2026-12-29",
+      "close": 24936.332,
+      "prev_close": 25090.6309,
+      "pct_change": -0.615
     },
     "^NDX": {
       "name": "나스닥100",
-      "date": "2026-12-28",
-      "close": 27924.6348,
-      "prev_close": 28003.5098,
-      "pct_change": -0.2817
+      "date": "2026-12-29",
+      "close": 27755.7695,
+      "prev_close": 27924.6309,
+      "pct_change": -0.6047
     },
     "NQ=F": {
       "name": "나스닥100 선물",
-      "date": "2026-12-28",
-      "close": 28203.75,
-      "prev_close": 28272.5,
-      "pct_change": -0.2432
+      "date": "2026-12-29",
+      "close": 28098.5,
+      "prev_close": 28184.75,
+      "pct_change": -0.306
     },
     "^RUT": {
       "name": "러셀2000",
-      "date": "2026-12-28",
-      "close": 2692.1924,
-      "prev_close": 2701.3999,
-      "pct_change": -0.3408
+      "date": "2026-12-29",
+      "close": 2686.3296,
+      "prev_close": 2692.1899,
+      "pct_change": -0.2177
     },
     "^VIX": {
       "name": "VIX",
-      "date": "2026-12-28",
-      "close": 15.43,
-      "prev_close": 14.82,
-      "pct_change": 4.1161
+      "date": "2026-12-29",
+      "close": 15.55,
+      "prev_close": 15.43,
+      "pct_change": 0.7777
     }
   },
   "holdings": {
     "NOW": {
-      "date": "2026-12-28",
-      "close": 79.62,
-      "prev_close": 80.26,
-      "pct_change": -0.7974,
-      "source": "history",
+      "date": "2026-12-29",
+      "close": 80.25,
+      "prev_close": 79.6686,
+      "pct_change": 0.7298,
+      "source": "fast_info",
       "stale": false
     },
     "TSLA": {
-      "date": "2026-12-28",
-      "close": 385.83,
-      "prev_close": 393.52,
-      "pct_change": -1.9542,
-      "source": "history",
+      "date": "2026-12-29",
+      "close": 384.24,
+      "prev_close": 384.78,
+      "pct_change": -0.1403,
+      "source": "fast_info",
       "stale": false
     },
     "SPCX": {
-      "date": "2026-12-28",
-      "close": 154.47,
-      "prev_close": 155.15,
-      "pct_change": -0.4383,
-      "source": "history",
+      "date": "2026-12-29",
+      "close": 154.5,
+      "prev_close": 154.68,
+      "pct_change": -0.1164,
+      "source": "fast_info",
       "stale": false
     },
     "INFQ": {
-      "date": "2026-12-28",
-      "close": 9.04,
-      "prev_close": 9.36,
-      "pct_change": -3.4188,
-      "source": "history",
+      "date": "2026-12-29",
+      "close": 9.1,
+      "prev_close": 9.13,
+      "pct_change": -0.3286,
+      "source": "fast_info",
       "stale": false
     },
     "PL": {
-      "date": "2026-12-28",
-      "close": 12.13,
-      "prev_close": 12.57,
-      "pct_change": -3.5004,
-      "source": "history",
+      "date": "2026-12-29",
+      "close": 11.9,
+      "prev_close": 12.11,
+      "pct_change": -1.7341,
+      "source": "fast_info",
       "stale": false
     },
     "QCOM": {
-      "date": "2026-12-28",
-      "close": 164.41,
-      "prev_close": 164.86,
-      "pct_change": -0.273,
-      "source": "history",
+      "date": "2026-12-29",
+      "close": 163.08,
+      "prev_close": 164.6191,
+      "pct_change": -0.9349,
+      "source": "fast_info",
       "stale": false
     }
   }
