@@ -1,35 +1,35 @@
 {
-  "updated_at": "2026-12-31T03:49:17Z",
+  "updated_at": "2027-01-01T01:54:22Z",
   "reference_symbol": "^GSPC",
-  "reference_date": "2026-12-30",
+  "reference_date": "2026-12-31",
   "indices": {
     "^GSPC": {
       "name": "S&P500",
-      "date": "2026-12-30",
-      "close": 7331.4399,
-      "prev_close": 7393.3999,
-      "pct_change": -0.838
+      "date": "2026-12-31",
+      "close": 7265.6099,
+      "prev_close": 7331.4399,
+      "pct_change": -0.8979
     },
     "^DJI": {
       "name": "다우지수",
-      "date": "2026-12-30",
-      "close": 49962.5117,
-      "prev_close": 50455.9414,
-      "pct_change": -0.9779
+      "date": "2026-12-31",
+      "close": 49520.7812,
+      "prev_close": 49962.5117,
+      "pct_change": -0.8841
     },
     "^IXIC": {
       "name": "나스닥종합지수",
-      "date": "2026-12-30",
-      "close": 24729.8184,
-      "prev_close": 24936.3301,
-      "pct_change": -0.8282
+      "date": "2026-12-31",
+      "close": 24493.168,
+      "prev_close": 24729.8203,
+      "pct_change": -0.957
     },
     "^NDX": {
       "name": "나스닥100",
-      "date": "2026-12-30",
-      "close": 27555.1836,
-      "prev_close": 27755.7695,
-      "pct_change": -0.7227
+      "date": "2026-12-31",
+      "close": 27264.3613,
+      "prev_close": 27555.1797,
+      "pct_change": -1.0554
     },
     "NQ=F": {
       "name": "나스닥100 선물",
@@ -40,66 +40,66 @@
     },
     "^RUT": {
       "name": "러셀2000",
-      "date": "2026-12-30",
-      "close": 2645.1746,
-      "prev_close": 2686.3301,
-      "pct_change": -1.532
+      "date": "2026-12-31",
+      "close": 2621.4421,
+      "prev_close": 2645.1799,
+      "pct_change": -0.8974
     },
     "^VIX": {
       "name": "VIX",
-      "date": "2026-12-30",
-      "close": 16.82,
-      "prev_close": 15.55,
-      "pct_change": 8.1672
+      "date": "2026-12-31",
+      "close": 17.69,
+      "prev_close": 16.82,
+      "pct_change": 5.1724
     }
   },
   "holdings": {
     "NOW": {
-      "date": "2026-12-30",
-      "close": 81.02,
-      "prev_close": 80.25,
-      "pct_change": 0.9595,
-      "source": "history",
+      "date": "2026-12-31",
+      "close": 81.63,
+      "prev_close": 81.1494,
+      "pct_change": 0.5922,
+      "source": "fast_info",
       "stale": false
     },
     "TSLA": {
-      "date": "2026-12-30",
-      "close": 387.54,
-      "prev_close": 384.24,
-      "pct_change": 0.8588,
-      "source": "history",
+      "date": "2026-12-31",
+      "close": 389.99,
+      "prev_close": 386.8027,
+      "pct_change": 0.824,
+      "source": "fast_info",
       "stale": false
     },
     "SPCX": {
-      "date": "2026-12-30",
-      "close": 151.0,
-      "prev_close": 154.5,
-      "pct_change": -2.2654,
-      "source": "history",
+      "date": "2026-12-31",
+      "close": 152.34,
+      "prev_close": 150.5,
+      "pct_change": 1.2226,
+      "source": "fast_info",
       "stale": false
     },
     "INFQ": {
-      "date": "2026-12-30",
-      "close": 9.0,
-      "prev_close": 9.1,
-      "pct_change": -1.0989,
-      "source": "history",
+      "date": "2026-12-31",
+      "close": 8.62,
+      "prev_close": 8.94,
+      "pct_change": -3.5794,
+      "source": "fast_info",
       "stale": false
     },
     "PL": {
-      "date": "2026-12-30",
-      "close": 11.64,
-      "prev_close": 11.9,
-      "pct_change": -2.1849,
-      "source": "history",
+      "date": "2026-12-31",
+      "close": 11.53,
+      "prev_close": 11.581,
+      "pct_change": -0.4404,
+      "source": "fast_info",
       "stale": false
     },
     "QCOM": {
-      "date": "2026-12-30",
-      "close": 160.38,
-      "prev_close": 163.08,
-      "pct_change": -1.6556,
-      "source": "history",
+      "date": "2026-12-31",
+      "close": 158.28,
+      "prev_close": 160.0,
+      "pct_change": -1.075,
+      "source": "fast_info",
       "stale": false
     }
   }
