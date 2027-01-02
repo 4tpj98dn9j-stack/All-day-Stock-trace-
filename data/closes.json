@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T03:57:11Z",
+  "updated_at": "2027-01-02T01:58:46Z",
   "reference_symbol": "^GSPC",
   "reference_date": "2026-12-31",
   "indices": {
@@ -20,14 +20,14 @@
     "^IXIC": {
       "name": "나스닥종합지수",
       "date": "2026-12-31",
-      "close": 24493.168,
+      "close": 24493.1699,
       "prev_close": 24729.8203,
-      "pct_change": -0.957
+      "pct_change": -0.9569
     },
     "^NDX": {
       "name": "나스닥100",
       "date": "2026-12-31",
-      "close": 27264.3613,
+      "close": 27264.3594,
       "prev_close": 27555.1797,
       "pct_change": -1.0554
     },
@@ -41,9 +41,9 @@
     "^RUT": {
       "name": "러셀2000",
       "date": "2026-12-31",
-      "close": 2621.4421,
+      "close": 2621.4399,
       "prev_close": 2645.1799,
-      "pct_change": -0.8974
+      "pct_change": -0.8975
     },
     "^VIX": {
       "name": "VIX",
